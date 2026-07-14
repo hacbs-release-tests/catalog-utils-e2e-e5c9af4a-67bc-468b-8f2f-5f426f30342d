@@ -66,7 +66,7 @@ spec:
       runAsUser: 1001
   steps:
     - name: filter-images
-      image: quay.io/konflux-ci/release-service-utils@sha256:48323c256efcb3c318762cb66b3a9cabd827a0bef2485cb91e8c7aed7d1fb1f0
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:8379709692ab9f78b88dafa80ed369f99c2ec80ccf07047120b2a0134bcc3175
       computeResources:
         limits:
           memory: 256Mi

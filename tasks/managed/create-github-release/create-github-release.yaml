@@ -135,7 +135,7 @@ spec:
         - name: sourceDataArtifact
           value: $(params.sourceDataArtifact)
     - name: create-release-from-binaries
-      image: quay.io/konflux-ci/release-service-utils@sha256:5546fa78d3c88d7b6a2e8cff8902f7757f00541d0bbaf113b9f293133894afa3
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:8379709692ab9f78b88dafa80ed369f99c2ec80ccf07047120b2a0134bcc3175
       computeResources:
         limits:
           memory: 512Mi
